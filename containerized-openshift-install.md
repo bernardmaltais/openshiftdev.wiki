@@ -18,7 +18,13 @@ tar xzf openshift-origin-client-tools-v3.9.0-191fece-linux-64bit.tar.gz
 sudo mv openshift-origin-client-tools-v3.9.0-191fece-linux-64bit/oc /usr/bin
 ```
 
-3. Create persistant storage directory and start openshift
+3. Set env var for public vm ip
+
+```shell
+export PUBIP=<type the pub ip here>
+```
+
+4. Create persistant storage directory and start openshift
 
 ```shell
 sudo mkdir /mydata
