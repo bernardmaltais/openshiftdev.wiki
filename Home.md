@@ -1,4 +1,5 @@
 Welcome to the openshiftdev wiki!
 
-centos 7 config
-containerized openshift install
+[centos 7 config]
+
+[containerized openshift install]
