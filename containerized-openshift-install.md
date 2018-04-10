@@ -17,3 +17,15 @@ tar xzf openshift-origin-client-tools-v3.9.0-191fece-linux-64bit.tar.gz
 
 sudo mv openshift-origin-client-tools-v3.9.0-191fece-linux-64bit/oc /usr/bin
 ```
+
+3. Create persistant storage directory and start openshift
+
+```shell
+sudo mkdir /mydata
+
+sudo oc cluster up --create-machine=false \
+  --host-data-dir=/mydata \
+  --metrics=true \
+  --public-hostname='$PUBIP' \
+  --routing-suffix=@PUBIP.xip.io
+```
