@@ -27,5 +27,5 @@ sudo oc cluster up --create-machine=false \
   --host-data-dir=/mydata \
   --metrics=true \
   --public-hostname='$PUBIP' \
-  --routing-suffix=@PUBIP.xip.io
+  --routing-suffix=$PUBIP.xip.io
 ```
