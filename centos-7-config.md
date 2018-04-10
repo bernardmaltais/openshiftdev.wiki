@@ -1,4 +1,5 @@
-  sudo sed -i 's/enforcing/permissive/g' /etc/selinux/config
+```shell  
+sudo sed -i 's/enforcing/permissive/g' /etc/selinux/config
 
   sudo systemctl stop firewalld
   sudo systemctl disable firewalld
@@ -23,4 +24,4 @@
   sudo yum -y install ntp
   sudo systemctl enable ntpd.service
   sudo systemctl start ntpd.service
-
+```
