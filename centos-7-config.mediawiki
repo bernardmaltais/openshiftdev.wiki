@@ -1,9 +1,9 @@
 sudo sed -i 's/enforcing/permissive/g' /etc/selinux/config
 
-sudo systemctl stop firewalld
-sudo systemctl disable firewalld
+  sudo systemctl stop firewalld
+  sudo systemctl disable firewalld
 
-sudo yum install -y yum-utils \
+  sudo yum install -y yum-utils \
   device-mapper-persistent-data \
   lvm2
 
