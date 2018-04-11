@@ -24,14 +24,22 @@ sudo mv openshift-origin-client-tools-v3.9.0-191fece-linux-64bit/oc /usr/bin
 export PUBIP=<type the pub ip here>
 ```
 
-4. Create persistant storage directory and start openshift
+4. Create persistant storage directory and create startup script
 
 ```shell
 sudo mkdir /mydata
 
-sudo oc cluster up --create-machine=false \
-  --host-data-dir=/mydata \
-  --metrics=true \
-  --public-hostname='$PUBIP' \
-  --routing-suffix=$PUBIP.xip.io
+tee ~/ocup.sh <<-'EOF'
+#!/bin/bash
+public_ip=`curl http://myip.dnsomatic.com`
+sudo oc cluster up --create-machine=false --host-data-dir=/mydata --metrics=true --public-hostname=$public_ip --routing-suffix=$public_ip.xip.io
+EOF
+
+chmod +x ~/ocup.sh
+```
+
+5. Start openshift
+
+```shell
+~/ocup.sh
 ```
