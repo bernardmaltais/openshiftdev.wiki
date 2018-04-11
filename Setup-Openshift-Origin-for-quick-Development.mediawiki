@@ -1,5 +1,5 @@
 Follow the next 2 steps:
 
-[[centos 7 config]]
+1.[[centos 7 config]]
 
-[[containerized openshift install]]
+2.[[containerized openshift install]]
