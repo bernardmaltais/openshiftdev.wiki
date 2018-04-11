@@ -18,13 +18,7 @@ tar xzf openshift-origin-client-tools-v3.9.0-191fece-linux-64bit.tar.gz
 sudo mv openshift-origin-client-tools-v3.9.0-191fece-linux-64bit/oc /usr/bin
 ```
 
-3. Set env var for public vm ip
-
-```shell
-export PUBIP=<type the pub ip here>
-```
-
-4. Create persistant storage directory and create startup script
+3. Create persistant storage directory and create startup script
 
 ```shell
 sudo mkdir /mydata
@@ -38,7 +32,7 @@ EOF
 chmod +x ~/ocup.sh
 ```
 
-5. Start openshift
+4. Start openshift
 
 ```shell
 ~/ocup.sh
