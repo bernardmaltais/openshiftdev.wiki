@@ -11,6 +11,8 @@ sudo systemctl restart docker
 2. Install openshift origin oc command:
 
 ```shell
+sudo yum install -y wget
+
 wget https://github.com/openshift/origin/releases/download/v3.9.0/openshift-origin-client-tools-v3.9.0-191fece-linux-64bit.tar.gz
 
 tar xzf openshift-origin-client-tools-v3.9.0-191fece-linux-64bit.tar.gz
