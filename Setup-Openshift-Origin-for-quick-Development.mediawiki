@@ -1,4 +1,4 @@
-Welcome to the openshiftdev wiki!
+Follow the next 2 steps:
 
 [[centos 7 config]]
 
