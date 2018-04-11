@@ -1,3 +1,5 @@
+This script will configure your Centos 7 OS to run container based applications like Rancher 2.0 or Openshift.
+
 ```shell  
 sudo sed -i 's/enforcing/permissive/g' /etc/selinux/config
 
