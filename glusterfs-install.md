@@ -18,7 +18,7 @@ sudo tee -a /etc/fstab <<-'EOF'
 /dev/sdc /data/brick1 xfs defaults 1 2
 EOF
 
-mount -a && mount
+sudo mount -a && mount
 ```
 
 From "server1"
