@@ -42,7 +42,7 @@ Step 6 - Set up a GlusterFS volume
 From any single server:
 
 ```shell
-sudo gluster volume create gv0 replica 2 gluster1:/bricks/brick1/gv0 gluster2:/bricks/brick1/gv0
+sudo gluster volume create gv0 replica 2 gluster1:/data/brick1/gv0 gluster2:/data/brick1/gv0
 sudo gluster volume start gv0
 ```
 Confirm that the volume shows "Started":
