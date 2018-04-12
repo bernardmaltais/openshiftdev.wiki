@@ -19,6 +19,8 @@ sudo tee -a /etc/fstab <<-'EOF'
 EOF
 
 sudo mount -a && mount
+
+sudo mkdir /data/brick1/gv0
 ```
 
 From "server1"
@@ -36,16 +38,11 @@ sudo gluster peer probe server1
 Note: Once this pool has been established, only trusted members may probe new servers into the pool. A new server cannot probe the pool, it must be probed from the pool.
 
 Step 6 - Set up a GlusterFS volume
-On both server1 and server2:
-
-```shell
-sudo mkdir /bricks/brick1/gv0
-```
 
 From any single server:
 
 ```shell
-sudo gluster volume create gv0 replica 2 server1:/bricks/brick1/gv0 server2:/bricks/brick1/gv0
+sudo gluster volume create gv0 replica 2 gluster1:/bricks/brick1/gv0 gluster2:/bricks/brick1/gv0
 sudo gluster volume start gv0
 ```
 Confirm that the volume shows "Started":
