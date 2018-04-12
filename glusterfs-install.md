@@ -19,3 +19,26 @@ sudo tee -a /etc/fstab <<-'EOF'
 EOF
 
 mount -a && mount
+```
+
+From "server1"
+
+# gluster peer probe server2
+Note: When using hostnames, the first server needs to be probed from one other server to set it's hostname.
+
+From "server2"
+
+# gluster peer probe server1
+Note: Once this pool has been established, only trusted members may probe new servers into the pool. A new server cannot probe the pool, it must be probed from the pool.
+
+Step 6 - Set up a GlusterFS volume
+On both server1 and server2:
+
+# mkdir /bricks/brick1/gv0
+From any single server:
+
+# gluster volume create gv0 replica 2 server1:/bricks/brick1/gv0 server2:/bricks/brick1/gv0
+# gluster volume start gv0
+Confirm that the volume shows "Started":
+
+# gluster volume info
