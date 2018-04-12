@@ -12,7 +12,7 @@ systemctl enable glusterd
 systemctl start glusterd
 
 sudo mkfs.xfs -i size=512 /dev/sdb
-mkdir -p /data/brick1
+sudo mkdir -p /data/brick1
 
 sudo tee /etc/fstab <<-'EOF'
 /dev/sdb /data/brick1 xfs defaults 1 2
