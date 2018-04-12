@@ -13,6 +13,9 @@ systemctl start glusterd
 
 sudo mkfs.xfs -i size=512 /dev/sdc
 mkdir -p /data/brick1
-sudo vi 
-echo '/dev/sdc /data/brick1 xfs defaults 1 2' >> /etc/fstab
+
+sudo tee /etc/fstab <<-'EOF'
+/dev/sdc /data/brick1 xfs defaults 1 2
+EOF
+
 mount -a && mount
