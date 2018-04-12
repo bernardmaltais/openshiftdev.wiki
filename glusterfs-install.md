@@ -6,8 +6,8 @@ sudo systemctl disable firewalld
 
 sudo yum -y update
 
-sudo yum install centos-release-gluster
-yum install glusterfs-server
+sudo yum -y install centos-release-gluster
+yum install -y glusterfs-server
 systemctl enable glusterd
 systemctl start glusterd
 
