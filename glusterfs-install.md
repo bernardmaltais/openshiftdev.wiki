@@ -7,9 +7,9 @@ sudo systemctl disable firewalld
 sudo yum -y update
 
 sudo yum -y install centos-release-gluster
-yum install -y glusterfs-server
-systemctl enable glusterd
-systemctl start glusterd
+sudo yum install -y glusterfs-server
+sudo systemctl enable glusterd
+sudo systemctl start glusterd
 
 sudo mkfs.xfs -i size=512 /dev/sdc
 sudo mkdir -p /data/brick1
