@@ -1,3 +1,5 @@
+Heavily inspired from https://docs.gluster.org/en/latest/Quick-Start-Guide/Quickstart/
+
 ```shell
 sudo sed -i 's/enforcing/permissive/g' /etc/selinux/config
 
