@@ -9,7 +9,7 @@ EOF
 
 sudo systemctl restart docker
 
-sudo yum -y install wget
+sudo yum -y install wget curl
 
 wget https://github.com/openshift/origin/releases/download/v3.9.0/openshift-origin-client-tools-v3.9.0-191fece-linux-64bit.tar.gz
 
