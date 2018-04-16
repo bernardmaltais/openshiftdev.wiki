@@ -1,4 +1,4 @@
-Use the following script as part of a GCP Template to automate the config and install of Openshift for dev testing.
+Use the following script as part of a GCP Template to automate the config and install of Openshift for dev testing. It can also be used as is on a minimal centos 7 VM to install and run openshift for development testing.
 
 ```shell
 sudo yum -y install docker
